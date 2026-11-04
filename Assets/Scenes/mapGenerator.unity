@@ -119,6 +119,63 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &125510017
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.10286
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.30414
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769142259283599857, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9069332822969641849, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
+      propertyPath: m_Name
+      value: GridGenerator
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 669e8b0c65049e24fad7afd346eab2e0, type: 3}
 --- !u!1 &140319344
 GameObject:
   m_ObjectHideFlags: 0
@@ -130,6 +187,7 @@ GameObject:
   - component: {fileID: 140319347}
   - component: {fileID: 140319346}
   - component: {fileID: 140319345}
+  - component: {fileID: 140319348}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -204,13 +262,57 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 140319344}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: 0.70710677, y: -0, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 50, y: 100, z: 45}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &140319348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140319344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &1205346965
 GameObject:
   m_ObjectHideFlags: 0
@@ -338,75 +440,10 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!1 &1717119975
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1717119976}
-  - component: {fileID: 1717119977}
-  m_Layer: 0
-  m_Name: WFCGenerator
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1717119976
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1717119975}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1717119977
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1717119975}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e38ef23def8721d438de7246cd3f0fd1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Core::Core.WFC.WaveFunctionCollapseGenerator
-  width: 10
-  height: 10
-  cellWidth: 2
-  cellHeight: 2
-  allTiles:
-  - {fileID: 11400000, guid: 7637b8dc9a13d9443840da324fad8cb3, type: 2}
-  - {fileID: 11400000, guid: 21b10e2cbdfdc7443886f2cffed57bcd, type: 2}
-  - {fileID: 11400000, guid: c68c35e0854fb6144ad2187cb62fc1a2, type: 2}
-  - {fileID: 11400000, guid: d220e6c5a3ac45443894f4a8a1e140ac, type: 2}
-  - {fileID: 11400000, guid: 10638010fd2cad3449c1d52f046dc66c, type: 2}
-  - {fileID: 11400000, guid: bf229c151a5b34d4c97f4a08f6bd1516, type: 2}
-  - {fileID: 11400000, guid: cb62506cebde1224089067205acaec30, type: 2}
-  - {fileID: 11400000, guid: c239b4e3b1f8e214a8a6b413295e059b, type: 2}
-  - {fileID: 11400000, guid: 0f22029d1c7e04f4382b26a1c2d2e52b, type: 2}
-  - {fileID: 11400000, guid: 6fe97e7ddaa02284f810ae7daa379b77, type: 2}
-  - {fileID: 11400000, guid: c0d4781c021708c4394b1a6c85bc3c9f, type: 2}
-  - {fileID: 11400000, guid: 6e27433f2d5523045bf6ec6304c517da, type: 2}
-  - {fileID: 11400000, guid: e48e78fe37043f844a4bd343adcf01bb, type: 2}
-  - {fileID: 11400000, guid: ce6491dde137aa54aa900695acc7032a, type: 2}
-  - {fileID: 11400000, guid: 450034089d549b847888a2068c81c477, type: 2}
-  - {fileID: 11400000, guid: ddc144c63d5dc1c42a76ee6500428309, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 140319347}
   - {fileID: 1205346967}
-  - {fileID: 1717119976}
+  - {fileID: 125510017}
