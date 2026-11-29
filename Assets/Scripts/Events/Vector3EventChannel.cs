@@ -1,5 +1,5 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "Vector3EventChannel", menuName = "Events/Vector3EventChannel")]
+[CreateAssetMenu(fileName = "V3EventChannel", menuName = "Events/V3EventChannel")]
 public class Vector3EventChannel : GenericEventChannel<Vector3>
 { }
