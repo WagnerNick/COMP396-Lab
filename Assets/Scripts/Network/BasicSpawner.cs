@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using Fusion;
 using Fusion.Sockets;
+using StarterAssets;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
